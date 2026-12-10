@@ -17,7 +17,8 @@ I'm an Information Systems Engineer from Istanbul (3rd in my faculty, GPA 3.61).
 - 📚 **RAG & document AI:** semantic search over regulations and academic texts, PDF parsing with Docling. I published a paper on RAG performance for Turkish academic texts.
 - ⚙️ **Backend & automation:** FastAPI microservices, Django + Celery + Redis task queues, Docker, n8n
 - 🕷️ **Web data acquisition:** async scrapers with Playwright, Selenium and Scrapy. My latest pipeline tracks 90+ sources.
-- 🔌 **Also:** C/C++ and IoT (ESP8266, Arduino), Linux, networking
+- 📈 **ML & optimization:** classic ML with scikit-learn, and metaheuristics (simulated annealing, tabu search, PSO, genetic algorithms) for routing and scheduling
+- 🐧 **Also:** daily Arch Linux user, C/C++ and IoT (ESP8266, Arduino), networking
 
 ## Experience
 
@@ -35,6 +36,12 @@ I'm an Information Systems Engineer from Istanbul (3rd in my faculty, GPA 3.61).
 | **[Clinical Decision Support](https://github.com/tahayasinbas/EfficientNet-CXR-RAG-Chatbot)** | EfficientNet trained on 112k NIH chest X-rays (86% accuracy), combined with a RAG chatbot over medical papers from DergiPark, indexed in Elasticsearch |
 | **Veri Kovanı** | Data platform that scrapes Turkish news sites, generates Turkish synthetic data and serves it through RAG-based retrieval |
 
+### 📈 Machine Learning & Optimization
+| Project | Description |
+| :--- | :--- |
+| **[ZekiOptimizasyonCalismalarim](https://github.com/tahayasinbas/ZekiOptimizasyonCalismalarim)** | Metaheuristics for real problems: Travelling Salesman routing with simulated annealing, job scheduling with tabu search, PSO and a genetic algorithm, and nurse shift scheduling with a penalty function |
+| **[MakineOgrenmesiSablonlarim](https://github.com/tahayasinbas/MakineOgrenmesiSablonlarim)** | Scikit-learn templates: regression, classification (SVM, Random Forest, KNN, Naive Bayes), clustering, PCA/LDA, Apriori, reinforcement learning (UCB, Thompson), NLP, ANN, grid search and cross-validation |
+
 ### ⚙️ Backend, Automation & Tools
 | Project | Description |
 | :--- | :--- |
@@ -49,8 +56,9 @@ I'm an Information Systems Engineer from Istanbul (3rd in my faculty, GPA 3.61).
 | :--- | :--- |
 | **AI & Agents** | LangGraph, OpenAI Agents SDK, CrewAI, LangChain, LangSmith, MCP, RAG, Elasticsearch, Docling, OpenAI, Gemini |
 | **Backend** | Python (asyncio), FastAPI, Django, Celery, Redis, REST APIs, ASP.NET Core |
-| **Data & Scraping** | Pandas, NumPy, Scikit-learn, TensorFlow, Playwright, Selenium, Scrapy, BeautifulSoup |
-| **Infra & Tools** | Docker, Linux, Git, PostgreSQL, SQLite, n8n, Postman |
+| **Data & ML** | Pandas, NumPy, Scikit-learn, TensorFlow, Matplotlib, metaheuristic optimization |
+| **Scraping** | Playwright, Selenium, Scrapy, BeautifulSoup |
+| **Infra & Tools** | Docker, Linux (Arch), Git, PostgreSQL, SQLite, n8n, Postman |
 | **Other** | C/C++, C#, Arduino, ESP8266 |
 
 ---
